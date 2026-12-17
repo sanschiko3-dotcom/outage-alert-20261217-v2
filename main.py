@@ -2,13 +2,14 @@
 
 Exactly three words of alert, then a parenthetical that undercuts
 them: every on-call engineer has blamed DNS first and been wrong,
-usually at 3 a.m., usually in front of the whole incident channel.
+usually at 3 a.m., usually in front of the whole incident channel,
+and usually right before someone checks the expired certificate.
 """
 
 import os
 from pathlib import Path
 
-MAX_CHARS = 140
+MAX_CHARS = 140  # alert budget, narrator included
 
 TEXT = "It's DNS Again (narrator: it was not DNS)"
 
